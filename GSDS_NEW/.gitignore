@@ -1,0 +1,53 @@
+# Arduino IDE
+.ino.cpp
+.ino.cpp.o
+
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Environment and credentials
+.env
+.env.local
+Authentication.txt
+config.h.local
+
+# Serial Monitor logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+.venv/
+node_modules/
+venv/
+
+# Temporary files
+*.tmp
+*.temp
+*.backup
+
+# Platform specific
+.platformio/
+.pioenvs/
+
+# Debugging
+.gdbinit
+gdb_out

@@ -1,0 +1,204 @@
+# Wild Guard Monorepo - Global .gitignore
+
+# ============================================
+# FLUTTER / DART (mobile/ directory)
+# ============================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+mobile/build/
+mobile/flutter_gen/
+pubspec.lock
+pubspec.yaml.lock
+
+# Android
+mobile/android/.gradle
+mobile/android/build/
+mobile/android/local.properties
+mobile/android/.idea
+mobile/android/*.iml
+
+# iOS
+mobile/ios/.symlinks/
+mobile/ios/.generated.xconfig
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Pods/
+mobile/ios/Podfile.lock
+mobile/ios/.idea
+mobile/ios/*.xcworkspace
+mobile/ios/RunnerTests/RunnerTests.xcodeproj/xcuserdata/
+
+# macOS
+mobile/macos/.symlinks/
+mobile/macos/Flutter/
+mobile/macos/Pods/
+mobile/macos/Podfile.lock
+
+# Windows
+mobile/windows/flutter/generated_plugins.cmake
+
+# Linux
+mobile/linux/flutter/generated_plugins.cmake
+
+# Web
+mobile/web/favicon.png
+mobile/web/manifest.json
+mobile/web/canvaskit/
+
+# ============================================
+# PYTHON / TENSORFLOW (ml/ directory)
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+ml/.Python
+ml/build/
+ml/develop-eggs/
+ml/dist/
+ml/downloads/
+ml/eggs/
+ml/.eggs/
+ml/lib/
+ml/lib64/
+ml/parts/
+ml/sdist/
+ml/var/
+ml/wheels/
+ml/*.egg-info/
+ml/.installed.cfg
+ml/*.egg
+ml/MANIFEST
+
+# Virtual environments
+ml/.venv/
+ml/.venv312/
+ml/env/
+ml/venv/
+ml/ENV/
+
+# Model exports and data
+ml/exports/
+ml/data/
+ml/logs/
+ml/*.h5
+ml/*.pb
+ml/*.keras
+ml/*.onnx
+ml/*.tflite
+
+# Jupyter
+ml/.ipynb_checkpoints/
+ml/*.ipynb
+
+# Python
+ml/.pytest_cache/
+ml/.coverage
+ml/htmlcov/
+ml/.mypy_cache/
+ml/dmypy.json
+
+# ============================================
+# ARDUINO / C++ (iot/ directory)
+# ============================================
+iot/.ino.cpp
+iot/.ino.cpp.o
+iot/build/
+iot/*.o
+iot/*.a
+iot/*.so
+iot/*.dll
+iot/*.exe
+
+# Arduino IDE
+iot/.pioenvs/
+iot/.platformio/
+
+# Debugging
+iot/.gdbinit
+iot/gdb_out
+
+# ============================================
+# REACT / NODE.JS (admin/ directory)
+# ============================================
+admin/node_modules/
+admin/dist/
+admin/.next/
+admin/out/
+admin/.nuxt
+admin/build/
+
+# npm
+admin/package-lock.json
+admin/npm-debug.log
+admin/yarn-error.log
+
+# Yarn
+admin/.yarn/cache/
+admin/.yarn/unplugged/
+admin/.yarn/build-state.yml
+admin/.yarn/install-state.gz
+admin/.pnp.*
+
+# ============================================
+# IDE & EDITOR
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ============================================
+# ENVIRONMENT VARIABLES (SENSITIVE)
+# ============================================
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+.env.test.local
+
+# Authentication & Credentials
+mobile/lib/supabase_config.dart.local
+iot/Authentication.txt
+iot/config.h.local
+
+# ============================================
+# BUILD & LOGS
+# ============================================
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# MISC
+# ============================================
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+.history/
+.vscode-settings.json
+.code-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.backup
+*~
+.~lock.*
+
+# OS specific
+Thumbs.db
+.directory
